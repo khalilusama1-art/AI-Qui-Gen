@@ -13,7 +13,7 @@ import streamlit as st
 from groq import Groq
 
 DATA_FILE = "data.json"
-MODEL = "llama-3.3-70b-versatile"  # free Groq model
+MODEL = "openai/gpt-oss-120b"  # free Groq model
 
 
 # ---------- Saving and loading ----------
